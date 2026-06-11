@@ -1,0 +1,6 @@
+body{font-family:Arial,sans-serif;background:#f4f6f9}
+.container{width:600px;margin:50px auto;background:white;padding:25px;border-radius:10px;box-shadow:0 0 10px gray}
+h1{text-align:center}
+input,button{width:100%;padding:12px;margin-top:10px}
+button{background:#0078ff;color:white;border:none;cursor:pointer}
+.warning{color:red;font-weight:bold}
